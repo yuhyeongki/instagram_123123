@@ -1,0 +1,6 @@
+{
+  "name": "파란반 클래스그램 (Classgram)",
+  "description": "사진과 글을 나누고 선생님께 비밀글도 보낼 수 있는 파란빛 학급 전용 인스타그램 SNS",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
